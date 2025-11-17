@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    
+        <style>
+            h1 {
+                width: 100px;
+                height: 100px;
+                background-color: dodgerblue;
+                margin: 100px auto; 
+                
+                animation-name: rotacao;
+                animation-duration: 2s;
+                animation-iteration-count: infinite; 
+                animation-timing-function: linear; 
+            }
+
+            body {
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation-name: colors-flash;
+            animation-duration: 4s;
+            animation-iteration-count: infinite; 
+            animation-timing-function: linear; 
+            }
+
+            @keyframes colors-flash {
+                0% {
+                    background-color: red;
+                }
+                25% {
+                    background-color: yellow;
+                }
+                50% {
+                    background-color: blue;
+                }
+                75% {
+                    background-color: green;
+                }
+                100% {
+                    background-color: red; 
+                }
+            }
+
+            .content {
+                color: white;
+                text-shadow: 2px 2px 4px #000000;
+                font-family: sans-serif;
+                text-align: center;
+            }
+
+            @keyframes rotacao {
+                0% {
+                    transform: rotate(0deg); /* No início (0%), sem rotação */
+                }
+                100% {
+                    transform: rotate(360deg); /* No final (100%), uma rotação completa (360 graus) */
+                }
+            }
+        </style>
+</head>
+
+<body>
+    <h1 class="content">Oi alo</h1>
+
+</body>
+</html>
